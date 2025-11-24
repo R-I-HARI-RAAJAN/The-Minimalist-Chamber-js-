@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Minimalist Chamber</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="output" class="console-box">
+            <p>*** The Minimalist Chamber ***</p>
+            <p>You awaken. The room is stark white, defined only by sharp shadows. A single, heavy, matte-black door confronts you.</p>
+        </div>
+        
+        <div id="inventory-display" class="console-box">
+            <p class="inventory-header">Inventory:</p>
+            <ul id="inventory-list">
+                </ul>
+        </div>
+
+        <div id="input-area">
+            <span id="prompt-char">&gt;</span>
+            <input type="text" id="command-input" placeholder="Type command (e.g., look, take note, use key)">
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
